@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- اسم التطبيق -->
+    <key>CFBundleName</key>
+    <string>MyPay</string>
+
+    <!-- سبب استخدام الكاميرا -->
+    <key>NSCameraUsageDescription</key>
+    <string>يحتاج التطبيق لاستخدام الكاميرا لمسح الفواتير واستخراج المبالغ.</string>
+
+    <!-- سبب الوصول إلى مكتبة الصور -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>يحتاج التطبيق للوصول إلى مكتبة الصور لاختيار صور الفواتير.</string>
+
+    <!-- سبب الوصول إلى مكتبة الصور عند الحفظ أو الكتابة -->
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>يحتاج التطبيق لحفظ الصور الناتجة من المسح في مكتبة الصور.</string>
+</dict>
+</plist>
+
